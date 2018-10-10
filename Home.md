@@ -6,7 +6,7 @@
 3. dataディレクトリ内にlabels.txtを作成
 4. dataディレクトリ内にvideos_inディレクトリを作成
 5. videos_inディレクトリ内に複数の動画をコピー
-6. 作業ディレクトリ内で `sudo docker run -it -p 8111:80 -v $PWD/data:/root/vatic/data wnseko/vatic-docker` を実行
+6. 作業ディレクトリ内で `docker run -it -p 8111:80 -v $PWD/data:/root/vatic/data wnseko/vatic-docker` を実行
 7. docker内で `bash /root/vatic/example.sh` を実行
 
 ## アノテーション方法
